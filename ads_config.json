@@ -15,6 +15,11 @@
       },
       {
         "id": "home_003",
+        "imageUrl": "https://raw.githubusercontent.com/JustHomii/homi-catalog-manifest/main/ads/banner3.webp",
+        "linkUrl": "https://witchform.com/payform/?uuid=HEFBWDWYBH"
+      },
+      {
+        "id": "home_004",
         "imageUrl": "https://raw.githubusercontent.com/JustHomii/homi-catalog-manifest/main/ads/banner1.png",
         "linkUrl": "https://store.steampowered.com/app/5022480/__1/"
       }
