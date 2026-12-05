@@ -10,6 +10,11 @@
       },
       {
         "id": "home_002",
+        "imageUrl": "https://raw.githubusercontent.com/JustHomii/homi-catalog-manifest/main/ads/banner2.jpg",
+        "linkUrl": "https://store.onstove.com/ko/games/106607"
+      },
+      {
+        "id": "home_003",
         "imageUrl": "https://raw.githubusercontent.com/JustHomii/homi-catalog-manifest/main/ads/banner1.png",
         "linkUrl": "https://store.steampowered.com/app/5022480/__1/"
       }
