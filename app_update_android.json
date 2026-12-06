@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": 4,
-  "title": "카탈로그 앱 업데이트!",
-  "message": "여러가지 업데이트 및 최적화 진행했습니다!",
+  "version": 5,
+  "title": "카탈로그 앱 업데이트!(왠만하면 필수!)",
+  "message": "나만의 카탈로그 업데이트 및 최적화 진행했습니다!",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.ilmangdong.homicatalog",
   "force": false
 }
