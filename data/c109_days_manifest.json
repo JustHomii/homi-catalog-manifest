@@ -1,0 +1,33 @@
+{
+  "eventId": "c109",
+  "updatedAt": "2026-12-19",
+  "days": [
+    {
+      "key": "day1",
+      "dayNum": 1,
+      "weekday": "火",
+      "labelKo": "1일차 (火)",
+      "labelJa": "1日目 (火)",
+      "file": "c109_day1.json",
+      "count": 10345
+    },
+    {
+      "key": "day2",
+      "dayNum": 2,
+      "weekday": "水",
+      "labelKo": "2일차 (水)",
+      "labelJa": "2日目 (水)",
+      "file": "c109_day2.json",
+      "count": 9789
+    },
+    {
+      "key": "day3",
+      "dayNum": 3,
+      "weekday": "木",
+      "labelKo": "3일차 (木)",
+      "labelJa": "3日目 (木)",
+      "file": "c109_day3.json",
+      "count": 10059
+    }
+  ]
+}
